@@ -1,0 +1,16 @@
+QWidget {
+    background-color: #070a07;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+
+QPushButton {
+    background-color: #001e00;
+    padding: 0.2em 1em;
+    border-radius: 0.2em;
+}
+
+#bold {
+    font-weight: 600;
+}
